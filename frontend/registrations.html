@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Registrations</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+  />
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="logo">EventPulse</div>
+
+    <nav class="nav-links">
+      <a href="#">Events</a>
+      <a href="#" class="active">My Registrations</a>
+      <a href="#">Profile</a>
+    </nav>
+
+    <button class="create-btn">Create Event</button>
+  </header>
+
+  <main class="container">
+
+    <div class="top-section">
+      <div>
+        <h1>My Registrations</h1>
+        <p>Manage your upcoming event attendance and ticket details.</p>
+      </div>
+
+      <div class="search-box">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <input type="text" placeholder="Search events..." />
+      </div>
+    </div>
+
+    <section class="table-container">
+
+      <div class="table-header">
+        <span>EVENT NAME</span>
+        <span>DATE</span>
+        <span>STATUS</span>
+        <span>ACTION</span>
+      </div>
+
+      <!-- Item -->
+      <div class="table-row">
+        <div class="event-info">
+          <img
+            src="https://images.unsplash.com/photo-1511578314322-379afb476865?q=80&w=300"
+            alt="Event"
+          />
+
+          <div>
+            <h3>Global Tech Summit 2024</h3>
+            <p>San Francisco, CA</p>
+          </div>
+        </div>
+
+        <div class="date-info">
+          <h4>Oct 24, 2024</h4>
+          <p>09:00 AM PST</p>
+        </div>
+
+        <div>
+          <span class="status confirmed">Confirmed</span>
+        </div>
+
+        <div class="action">
+          <a href="#">View <i class="fa-solid fa-angle-right"></i></a>
+        </div>
+      </div>
+
+      <!-- Item -->
+      <div class="table-row">
+        <div class="event-info">
+          <img
+            src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?q=80&w=300"
+            alt="Event"
+          />
+
+          <div>
+            <h3>Community Arts Festival</h3>
+            <p>Austin, TX</p>
+          </div>
+        </div>
+
+        <div class="date-info">
+          <h4>Nov 12, 2024</h4>
+          <p>11:00 AM CST</p>
+        </div>
+
+        <div>
+          <span class="status pending">Pending</span>
+        </div>
+
+        <div class="action">
+          <a href="#">View <i class="fa-solid fa-angle-right"></i></a>
+        </div>
+      </div>
+
+      <!-- Item -->
+      <div class="table-row">
+        <div class="event-info">
+          <img
+            src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?q=80&w=300"
+            alt="Event"
+          />
+
+          <div>
+            <h3>Modern UI Workshop</h3>
+            <p>Remote Event</p>
+          </div>
+        </div>
+
+        <div class="date-info">
+          <h4>Dec 05, 2024</h4>
+          <p>10:00 AM EST</p>
+        </div>
+
+        <div>
+          <span class="status confirmed">Confirmed</span>
+        </div>
+
+        <div class="action">
+          <a href="#">View <i class="fa-solid fa-angle-right"></i></a>
+        </div>
+      </div>
+
+      <div class="table-footer">
+        <p>Showing 3 of 12 registrations</p>
+
+        <div class="pagination">
+          <button><i class="fa-solid fa-angle-left"></i></button>
+          <button class="active-page">
+            <i class="fa-solid fa-angle-right"></i>
+          </button>
+        </div>
+      </div>
+
+    </section>
+
+  </main>
+
+</body>
+</html>
